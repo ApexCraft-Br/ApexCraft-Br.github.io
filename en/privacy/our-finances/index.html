@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy — Nossas Finanças (Our Finances) — ApexCraft</title>
+  <meta name="description" content="Privacy policy for Nossas Finanças / Our Finances (ApexCraft). Offline-first household ledger on this device; optional invite-based household sync.">
+  <meta name="theme-color" content="#06101F">
+  <link rel="canonical" href="https://apexcraft-br.github.io/en/privacy/our-finances/">
+  <link rel="alternate" hreflang="pt-BR" href="https://apexcraft-br.github.io/privacy/our-finances/">
+  <link rel="alternate" hreflang="en" href="https://apexcraft-br.github.io/en/privacy/our-finances/">
+  <link rel="alternate" hreflang="x-default" href="https://apexcraft-br.github.io/">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+  <meta property="og:title" content="Privacy — Nossas Finanças (Our Finances) — ApexCraft">
+  <meta property="og:description" content="Privacy policy for Nossas Finanças / Our Finances (ApexCraft).">
+  <meta property="og:url" content="https://apexcraft-br.github.io/en/privacy/our-finances/">
+  <meta property="og:image" content="https://apexcraft-br.github.io/assets/og.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="index,follow">
+</head>
+<body class="circuit">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/en/">
+        <img src="/assets/apexcraft-mark.svg" width="36" height="36" alt="">
+        <span>ApexCraft</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-apps" href="/en/#apps">Apps</a>
+        <a href="/en/privacy/" aria-current="page">Privacy</a>
+        <div class="lang" role="group" aria-label="Language">
+          <a href="/privacy/our-finances/" lang="pt-BR" hreflang="pt-BR">PT</a>
+          <a href="/en/privacy/our-finances/" lang="en" hreflang="en" aria-current="true">EN</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div id="content">
+  <main class="wrap page">
+    <article class="policy" lang="en" id="en">
+    <header>
+      <p class="kicker">Nossas Finanças</p>
+      <h1>Privacy policy — Nossas Finanças (Our Finances)</h1>
+      <p class="publisher">Published by ApexCraft (ApexCraft-Br)</p>
+      <p class="updated">Last updated: <time datetime="2026-12-28">December 28, 2026</time></p>
+    </header>
+    <section id="who"><h2>Who we are</h2><p>This policy describes the Nossas Finanças app (English name: Our Finances), published by ApexCraft (GitHub organization ApexCraft-Br). ApexCraft is a Brazilian software studio.</p><p>Questions: <a href="mailto:apexcraft@googlegroups.com">apexcraft@googlegroups.com</a>.</p></section>
+    <section id="what"><h2>What the app is</h2><p>Nossas Finanças is a personal and household finance manager for couples and families: an append-only ledger with three social pots (mine, yours, ours), monthly category budgets, budgeting methods as a lens, an origin account, and optional cards. We are not a financial institution, we do not connect to bank accounts (no Open Finance), and we do not provide investment advice.</p></section>
+    <section id="data"><h2>Data we store</h2><p>The app is offline-first. The source of truth stays on this device (local Drift / SQLite database), with monetary amounts stored in integer minor units. In v1 this includes:</p><ul><li>Household, members, categories, and chosen budgeting method</li><li>Append-only ledger events (including reversals) and monthly budget lines</li><li>Origin account, optional cards, and statements</li><li>Local preferences (theme, language, and high contrast)</li></ul><p>There are no ads, no in-app purchases, no analytics SDK, and no public feed.</p></section>
+    <section id="backup"><h2>On-device backup and restore</h2><p>You can export or restore a JSON backup through the system file picker, always initiated by you. Temporary copies created by the file picker are cleared after the operation. Exported files remain under your control and are never sent to ApexCraft.</p></section>
+    <section id="sync"><h2>Optional household sync</h2><p>You can use the app strictly on this device with no account and no sign-in. When you choose to generate an invite code or join an existing household, the app uses Firebase Auth and Cloud Firestore solely to sync that household's data across invited devices.</p><p>Without an invite, no financial data leaves your device. Even with sync enabled, recording events continues to work offline.</p></section>
+    <section id="sdks"><h2>Third-party libraries</h2><p>The app is built with Flutter. None of the libraries below are ad networks, analytics SDKs, or social trackers.</p><ul><li>Flutter — application framework</li><li>drift / sqlite3 — local on-device database</li><li>file_picker / ac_file_manager — user-initiated JSON backup export and import</li><li>connectivity_plus — connectivity indicator for optional sync</li><li>Firebase (Auth / Firestore) — used only when you opt into household invite and sync</li></ul></section>
+    <section id="sharing"><h2>Sharing and telemetry</h2><p>We do not sell data, we do not collect usage telemetry, and we do not include analytics SDKs or cross-app/cross-site tracking.</p><p>When household sync is enabled, that household's data is stored in Firebase under security rules that restrict read and write access exclusively to invited members of that household.</p></section>
+    <section id="retention"><h2>Retention and deletion</h2><p>Local data remains on your device while the app is installed and its storage is not cleared. You can delete local data by clearing app storage or uninstalling the app. If you enabled household sync and want cloud data deleted, contact us at the email below.</p></section>
+    <section id="children"><h2>Children</h2><p>The app is not directed at children. The target audience on Google Play is 13+ and the app does not participate in the Designed for Families program.</p></section>
+    <section id="changes"><h2>Changes</h2><p>If this policy changes, we will update the date at the top. The URL remains <a href="https://apexcraft-br.github.io/en/privacy/our-finances/">https://apexcraft-br.github.io/en/privacy/our-finances/</a> — we do not rename this path.</p></section>
+    <section id="contact"><h2>Contact</h2><p>ApexCraft (ApexCraft-Br). Email: <a href="mailto:apexcraft@googlegroups.com">apexcraft@googlegroups.com</a>.</p></section>
+  </article>
+  </main></div>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 ApexCraft (ApexCraft-Br). All rights reserved.</p>
+      <p class="footer-links">
+        <a href="/en/privacy/">Privacy</a>
+        <a href="mailto:apexcraft@googlegroups.com">Contact</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
